@@ -9,3 +9,5 @@ Here's how:
  - Propose these changes, by entering a suitable name and details for your changes, and clicking "Propose File Change". (this will create a new branch on your fork and make a pull request)
  - We will review your changes, and if they are reasonable, we will accept them.
  - Don't be afraid to make a few pull requests, but don't spam us either.
+
+Note to self: This wiki needs a wiki
