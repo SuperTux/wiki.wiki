@@ -1,6 +1,6 @@
 The wiki of all wikis, the wiki wiki!
 
-This wiki is desperately in need of some maintenance, so please contribute to it.
+This wiki repo is desperately in need of some maintenance, so please contribute to it.
 
 Here's how:
 
