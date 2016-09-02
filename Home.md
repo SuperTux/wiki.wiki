@@ -10,4 +10,3 @@ Here's how:
  - We will review your changes, and if they are reasonable, we will accept them.
  - Don't be afraid to make a few pull requests, but don't spam us either.
 
-Note to self: This wiki needs a wiki
