@@ -10,3 +10,5 @@ Here's how:
  - We will review your changes, and if they are reasonable, we will accept them.
  - Don't be afraid to make a few pull requests, but don't spam us either.
 
+**Please only make changes to pages you know lots about, don't change our pages where it is not necessary**
+
